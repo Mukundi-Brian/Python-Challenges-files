@@ -18,12 +18,12 @@ direction = {"up":(-1, 0),
 
 robot_position = (1, 1)
 
-miam_names = []
+# miam_names = []
 
-miam_names.append("Miam")
-miam_names.append("Muhahahaha, you are a genius")
+# miam_names.append("Miam")
+# miam_names.append("Muhahahaha, you are a genius")
 
-print(miam_names)
+# print(miam_names)
 # for pos_name, (d_row, d_col) in direction.items():
 #     new_row = robot_position[0] + d_row
 #     new_col = robot_position[1] + d_col
@@ -40,3 +40,17 @@ print(miam_names)
 #         print(f"{pos_name}: unsafe")
 #     else:
 #         print("Something is wrong but I can't tell you what :)")
+
+# smallest = float('inf')
+
+# for i in range(5):
+#     val = int(input("Enter a number: "))
+#     if val < smallest:
+#         smallest = val
+# print(smallest)
+number_1 = (30, 12)
+number_2 = (42, 10)
+ranged_no = 0
+
+my_num = 1/10 * 100
+print(my_num)
