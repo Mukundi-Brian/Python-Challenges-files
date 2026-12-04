@@ -43,8 +43,8 @@ for i in range (5):
     if mistake_count == 3:
         break
     if user_choice > 20:
-            print("You lose for not following instructions!!!")
-            break
+        print("You lose for not following instructions!!!")
+        break
     elif user_choice == computer_choice:
         print("Excellent work!!! You got it.")
         break
@@ -58,5 +58,3 @@ for i in range (5):
         print(f"Guess Lower! You have {4-i} Attempt(s) remaining.")
 
 # Things to note: Use formatted strings, for loops are iterated automatically on python, try and except
-    
-    
