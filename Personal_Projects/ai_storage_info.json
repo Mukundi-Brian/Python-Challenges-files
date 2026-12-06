@@ -1,0 +1,32 @@
+{
+    "rock": 3,
+    "paper": 5,
+    "scissors": 1,
+    "history": [
+        {
+            "user_move": "rock",
+            "comp_move": "paper",
+            "result": "lose"
+        },
+        {
+            "user_move": "paper",
+            "comp_move": "rock",
+            "result": "win"
+        },
+        {
+            "user_move": "paper",
+            "comp_move": "rock",
+            "result": "win"
+        },
+        {
+            "user_move": "paper",
+            "comp_move": "rock",
+            "result": "win"
+        },
+        {
+            "user_move": "rock",
+            "comp_move": "scissors",
+            "result": "win"
+        }
+    ]
+}

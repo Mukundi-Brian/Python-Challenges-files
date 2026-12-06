@@ -14,5 +14,3 @@ def play_game_choices(user_choice, ai_choice):
         return "win"
     else:
         return "lose"
-
-print(play_game_choices("scissors", "rock"))
