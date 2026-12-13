@@ -74,14 +74,11 @@ robot_position = (1, 1)
 #     time.sleep(2)
 # print("Happy new YEAR!!! Miam")
 
-scores = [100, 80, 65, 55, 80]
+scores = [1, 2, 3, 4, 5]
 
-largest_num = 0
-smallest_num = float('inf')
-for num in scores:
-    if num > largest_num:
-        largest_num = num
-    elif num < smallest_num:
-        smallest_num = num
-print(largest_num)
-print(smallest_num)
+avg_3_scores = []
+for i in range(1, len(scores) - 1):
+    avg_3 = (scores[i - 1] + scores[i] + scores[i + 1]) / 3
+    avg_3_scores.append(avg_3)
+
+print(avg_3_scores)

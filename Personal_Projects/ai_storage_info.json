@@ -1,32 +1,32 @@
 {
-    "rock": 3,
-    "paper": 5,
-    "scissors": 1,
-    "history": [
-        {
-            "user_move": "rock",
-            "comp_move": "paper",
-            "result": "lose"
-        },
-        {
-            "user_move": "paper",
-            "comp_move": "rock",
-            "result": "win"
-        },
-        {
-            "user_move": "paper",
-            "comp_move": "rock",
-            "result": "win"
-        },
-        {
-            "user_move": "paper",
-            "comp_move": "rock",
-            "result": "win"
-        },
-        {
-            "user_move": "rock",
-            "comp_move": "scissors",
-            "result": "win"
-        }
-    ]
+    "rock_paper_lose": {
+        "rock": 4,
+        "paper": 0,
+        "scissors": 0
+    },
+    "scissors_paper_win": {
+        "rock": 0,
+        "paper": 0,
+        "scissors": 1
+    },
+    "rock_scissors_win": {
+        "rock": 2,
+        "paper": 0,
+        "scissors": 0
+    },
+    "paper_scissors_lose": {
+        "rock": 0,
+        "paper": 2,
+        "scissors": 0
+    },
+    "scissors_rock_lose": {
+        "rock": 0,
+        "paper": 0,
+        "scissors": 2
+    },
+    "paper_rock_win": {
+        "rock": 0,
+        "paper": 2,
+        "scissors": 0
+    }
 }

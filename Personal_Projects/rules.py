@@ -1,4 +1,4 @@
-# This code contains the rules for the rock, paper, scissors game
+"""This code contains the rules for the rock, paper, scissors game"""
 
 game_mechanics = {
     "rock": "scissors",
